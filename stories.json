@@ -1,0 +1,78 @@
+{
+ "_nota": "Una story al día a las 13:30 (Madrid). La publica la tarea «R28 · Story diaria» con Meta Business Suite. Adhesivo de enlace a https://r28.es con el texto «Pedir acceso» justo debajo de la flecha, si Business Suite lo permite.",
+ "stories": [
+  {
+   "fecha": "2026-12-22",
+   "archivo": "https://ociojuan.github.io/r28-ig/story-s21-martes.mp4",
+   "tipo": "video",
+   "ia": false,
+   "adhesivos": [
+    "enlace"
+   ],
+   "alt": "Sobre fondo negro, una figura anatómica translúcida hace una zancada con los músculos que trabajan en lima."
+  },
+  {
+   "fecha": "2026-12-23",
+   "archivo": "https://ociojuan.github.io/r28-ig/story-s21-miercoles.jpg",
+   "tipo": "foto",
+   "ia": false,
+   "adhesivos": [
+    "encuesta: «Lo recupero otro día» / «Lo dejo pasar», en el hueco bajo el titular",
+    "enlace"
+   ],
+   "alt": "Sobre fondo claro, la pregunta «¿Qué haces cuando no puedes entrenar?»."
+  },
+  {
+   "fecha": "2026-12-24",
+   "archivo": "https://ociojuan.github.io/r28-ig/story-s21-jueves.jpg",
+   "tipo": "foto",
+   "ia": true,
+   "adhesivos": [
+    "caja de preguntas «Cuéntanoslo», en el hueco bajo el titular",
+    "enlace"
+   ],
+   "alt": "Una corredora salta un arroyo en un sendero del bosque, barrida por el movimiento."
+  },
+  {
+   "fecha": "2026-12-25",
+   "archivo": "https://ociojuan.github.io/r28-ig/story-s21-viernes.jpg",
+   "tipo": "foto",
+   "ia": false,
+   "adhesivos": [
+    "enlace"
+   ],
+   "alt": "Sobre fondo claro, el texto «Hoy toca descansar. También es entrenar» y una tarjeta del coach."
+  },
+  {
+   "fecha": "2026-12-26",
+   "archivo": "https://ociojuan.github.io/r28-ig/story-s21-sabado.jpg",
+   "tipo": "foto",
+   "ia": true,
+   "adhesivos": [
+    "enlace"
+   ],
+   "alt": "Un corredor de montaña, pequeño, cruza una cresta rocosa entre nubes bajas."
+  },
+  {
+   "fecha": "2026-12-27",
+   "archivo": "https://ociojuan.github.io/r28-ig/story-s21-domingo.jpg",
+   "tipo": "foto",
+   "ia": true,
+   "adhesivos": [
+    "enlace"
+   ],
+   "alt": "Una corredora esprinta en la curva de una pista de atletismo al anochecer."
+  }
+ ],
+ "reserva": [
+  {
+   "archivo": "https://ociojuan.github.io/r28-ig/story-reserva-sentadilla.mp4",
+   "tipo": "video",
+   "ia": false,
+   "adhesivos": [
+    "enlace"
+   ],
+   "alt": "Sobre fondo negro, una figura anatómica translúcida hace una sentadilla con los músculos que trabajan en lima."
+  }
+ ]
+}
